@@ -52,6 +52,5 @@ I am looking for a remote junior role in software development or system administ
 - **Email:** benjamin@lashell.mailer.me
 - **LinkedIn:** [linkedin.com/in/benjamin-lashell](https://www.linkedin.com/in/benjamin-lashell/)
 - **GitHub:** [github.com/BenjaminSLS](https://github.com/BenjaminSLS)
-- **Bluesky:** [bsky.app/profile/benjaminsls.tngl.sh](https://bsky.app/profile/benjaminsls.tngl.sh)
 
 <sub>Last updated: October 2026</sub>
