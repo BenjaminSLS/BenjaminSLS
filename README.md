@@ -22,17 +22,12 @@ I am a student who cares about building software and systems that respect the pe
 - I work and learn well without close supervision, and I would rather explain a fix so someone understands it than simply apply it for them.
 - I would rather ship something with good documentation and reproducibility than a cluttered, buggy mess that only works on my machine.
 
-## Looking for New Roles
-
-I am looking for a remote junior role in software development or system administration.
-
 ## Featured Projects
 
 | Project | Description | Stack |
 | --- | --- | --- |
 | **[NixOS-Public](https://github.com/BenjaminSLS/NixOS-Public)** | A declarative NixOS desktop — packages, services, and dotfiles defined in code before being rebuilt atomically from a pinned `flake.lock`. | Nix, NixOS, Home Manager |
 | **[CLI-Escape](https://github.com/BenjaminSLS/CLI-Escape)** | A command-line escape game with modular code and clean terminal UX. | Python |
-| **[Select-the-Star](https://github.com/BenjaminSLS/Select-the-Star)** | A command-line game where the user has to choose the row and column the star has been placed in. | Python |
 
 ## Tools
 
