@@ -26,7 +26,8 @@ I am a student who cares about building software and systems that respect the pe
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| **[NixOS-Public](https://github.com/BenjaminSLS/NixOS-Public)** | A declarative NixOS desktop — packages, services, and dotfiles defined in code before being rebuilt atomically from a pinned `flake.lock`. | Nix, NixOS, Home Manager |
+| **[NixOS](https://github.com/BenjaminSLS/NixOS)** | A declarative NixOS desktop — packages, services, and dotfiles defined in code before being rebuilt atomically from a pinned `flake.lock`. | Nix, NixOS, Home Manager |
+| **[NixOS-Build](https://github.com/BenjaminSLS/NixOS-Build)** | A command line based Python program that allows the user to download NixOS and set their prefered directory name, username, hostname, timezone, and locale with a few simple inputs.
 | **[CLI-Escape](https://github.com/BenjaminSLS/CLI-Escape)** | A command-line escape game with modular code and clean terminal UX. | Python |
 
 ## Tools
