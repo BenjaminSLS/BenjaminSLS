@@ -50,4 +50,4 @@ I am a student who cares about building software and systems that respect the pe
 - **LinkedIn:** [linkedin.com/in/benjamin-lashell](https://www.linkedin.com/in/benjamin-lashell/)
 - **Website:** [sphericalsky.com](https://portfolio.sphericalsky.com)
 
-<sub>Last updated: October 2026</sub>
+<sub>Last updated: December 2026</sub>
