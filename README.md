@@ -48,6 +48,6 @@ I am a student who cares about building software and systems that respect the pe
 
 - **Email:** benjamin@lashell.mailer.me
 - **LinkedIn:** [linkedin.com/in/benjamin-lashell](https://www.linkedin.com/in/benjamin-lashell/)
-- **Website:** [sphericalsky.com](https://portfolio.sphericalsky.com)
+- **Website:** [sphericalsky.com](https://www.sphericalsky.com)
 
 <sub>Last updated: December 2026</sub>
