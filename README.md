@@ -28,6 +28,7 @@ I am a student who cares about building software and systems that respect the pe
 | --- | --- | --- |
 | **[NixOS-Build](https://github.com/BenjaminSLS/NixOS-Build)** | A command line based Python program that allows the user to download NixOS and set their prefered directory name, username, hostname, timezone, and locale with a few simple inputs. | Python |
 | **[NixOS](https://github.com/BenjaminSLS/NixOS)** | A declarative NixOS desktop — packages, services, and dotfiles defined in code before being rebuilt atomically from a pinned `flake.lock`. | Nix, NixOS, Home Manager |
+| **[Ideal-Awareness-Concept](https://github.com/BenjaminSLS/Ideal-Awareness-Concept)** | An AI-generated Godot driving prototype in which I manually wrote and refined prompts, tested camera and traffic behavior, and used bug reports to guide revisions and verify fixes. | gdscript, Claude Sonnet, Godot Engine |
 | **[CLI-Escape](https://github.com/BenjaminSLS/CLI-Escape)** | A command-line escape game with modular code and clean terminal UX. | Python |
 
 ## Tools
